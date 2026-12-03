@@ -18,7 +18,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 - react-redux (redux toolkit)
 - tailwindcss
 
-## used 'ReduxToolkit' for session management 
+## used 'Redux Toolkit' for session management 
 
 ## Error:
 [auth][error] MissingSecret: Please define a `secret`.. Read more at https://errors.authjs.dev#missingsecret
@@ -74,7 +74,7 @@ without this folder, application cannot run.
 Run the development server:
 
 ```bash
-npm run dev
+npm run dev ✓
 # or
 yarn dev
 # or

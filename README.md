@@ -59,6 +59,7 @@ Folder2: 'src/app'
 
 
 ## Getting Started
+## How to run the application (without using Docker)
 
 First, install the dependencies (listed in package.json file)
 

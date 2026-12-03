@@ -27,8 +27,14 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 (Thrown when the 'trustHost' option was not set to 'true').    
   
 
-### Fetching data from third pary API https://dummyjson.com/products (see in '/src/actions/index.js')
-      
+### Fetching data from third pary API
+
+```bash
+https://dummyjson.com/products 
+
+(see in '/src/actions/index.js')
+```
+
 ## Nextjs14/15 application structure 
 
 ```bash

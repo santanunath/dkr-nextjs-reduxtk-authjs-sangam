@@ -6,6 +6,8 @@ COPY package*.json ./
 
 RUN npm install
 
-COPY .  .
+COPY ./  ./
 
-RUN npm run build  #for production environment 
+RUN npm run build  #prod environment 
+
+#RUN npm run dev  #dev environment 

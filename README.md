@@ -8,7 +8,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 
 ## Tech Stack
-- Nextjs (v14.2.3) Reactjs v18
+- Nextjs(v14.2.3) Reactjs(v18)
 - Nodejs (version in Dockerfile)
 - radix-ui
 - class-variance-authority
@@ -18,7 +18,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 - react-redux (redux toolkit)
 - tailwindcss
 
-## used 'Redux Toolkit' for session management 
+## used 'ReduxToolkit' for session management 
 
 ## Error:
 [auth][error] MissingSecret: Please define a `secret`.. Read more at https://errors.authjs.dev#missingsecret
@@ -27,10 +27,9 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 (Thrown when the 'trustHost' option was not set to 'true').    
   
 
-### Fetching data from third pary API https://dummyjson.com/products (see in /src/actions/index.js)
+### Fetching data from third pary API https://dummyjson.com/products (see in '/src/actions/index.js')
       
 ## Nextjs14/15 application structure 
-
 
 ```bash
 two(2) folders are created automatically.
@@ -75,9 +74,14 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open    
+http://localhost:3000    
+(or)      
+http://host-ip:3000     
+with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+You can start editing the page by modifying 'app/page.js', 
+The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 

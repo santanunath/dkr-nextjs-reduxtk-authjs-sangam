@@ -30,6 +30,29 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 ### Fetching data from third pary API https://dummyjson.com/products (see in /src/actions/index.js)
       
 ## Nextjs14/15 application structure 
+
+
+```bash
+two(2) folders are created automatically.
+
+Folder1: 'piblic'
+Folder2: 'src/app'
+
+
+- all 'pages' must be defined inside folder /src/app/
+
+- all 'APIs' must be defined inside folder /src/app/api/
+
+- all 'ui components' are defined inside folder /src/components/ 
+
+- 'db connection' is defined inside folder /src/dbConfig/
+
+- all 'db model schema' are defined inside folder /src/models/
+
+- all 'utilities' (tokens, mailers) are defined inside folder /src/helpers/
+
+```
+
   
 - 'public' and 'src/app' folders are created automatically.   
 - a default Home page is created automatically in '/src/app/page.js'

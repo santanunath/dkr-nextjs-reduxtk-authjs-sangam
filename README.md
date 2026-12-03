@@ -94,6 +94,23 @@ The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
+
+## How to run the application (using Docker)
+
+```bash
+$ sudo docker-compose up -d
+$ sudo docker ps 
+$ sudo docker-compose down
+
+```
+
+Open    
+http://localhost:3000    
+(or)      
+http://host-ip:3000     
+with your browser to see the result.
+
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

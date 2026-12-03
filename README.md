@@ -38,29 +38,19 @@ two(2) folders are created automatically.
 Folder1: 'piblic'
 Folder2: 'src/app'
 
+- a default 'Home page' is created automatically in '/src/app/page.js'
 
 - all 'pages' must be defined inside folder /src/app/
 
-- all 'APIs' must be defined inside folder /src/app/api/
+- all 'server actions' (API substitute) are  defined in folder /src/actions/
 
 - all 'ui components' are defined inside folder /src/components/ 
 
-- 'db connection' is defined inside folder /src/dbConfig/
+- for 'Redux Toolkit', we have created folders 'src/lib', 'src/provider', 'src/store'
 
-- all 'db model schema' are defined inside folder /src/models/
-
-- all 'utilities' (tokens, mailers) are defined inside folder /src/helpers/
+- third party API (https://dummyjson.com/products) called in '/src/actions/'
 
 ```
-
-  
-- 'public' and 'src/app' folders are created automatically.   
-- a default Home page is created automatically in '/src/app/page.js'
-- all 'pages' in nextjs must be defined inside folder /src/app/
-- all server actions (API substitute) defined in folder /src/actions/
-- all 'ui components' are defined inside folder /src/components/ 
-- for Redux Toolkit, we have created folders src/lib, src/procider, src/store
-- third party API (https://dummyjson.com/products) called in /src/actions/
 
 
 ## Getting Started

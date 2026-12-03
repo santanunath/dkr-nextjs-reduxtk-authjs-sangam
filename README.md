@@ -66,6 +66,9 @@ First, install the dependencies (listed in package.json file)
 npm install 
 # or
 npm i
+
+Note: 'modules' folder is created.
+without this folder, application cannot run.
 ```
 
 Run the development server:
